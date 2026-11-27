@@ -262,7 +262,7 @@
   // ---------- cover (first page) ----------
   function viewCover() {
     app.innerHTML = '<section class="cover" aria-labelledby="cover-title">' +
-      '<h1 id="cover-title">Crimson<span>Prep</span></h1>' +
+      '<h1 id="cover-title">CrimsonPrep</h1>' +
       "<p class=\"cover-lede\"><span>Your guide to Kelley club interviews and resumes.</span></p>" +
       '<nav class="cover-nav" aria-label="Pages">' +
       '<a class="btn" href="#/clubs">Browse Clubs</a>' +
